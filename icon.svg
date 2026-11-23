@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <radialGradient id="cremaBg" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#e3a857"/>
+      <stop offset="55%" stop-color="#8b4513"/>
+      <stop offset="100%" stop-color="#22120b"/>
+    </radialGradient>
+    <linearGradient id="beanGrad" x1="16" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f3d2a2"/>
+      <stop offset="50%" stop-color="#b66b32"/>
+      <stop offset="100%" stop-color="#4e240f"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#cremaBg)" stroke="#f0c27b" stroke-width="2"/>
+  <ellipse cx="32" cy="32" rx="15" ry="20" transform="rotate(-24 32 32)" fill="url(#beanGrad)" stroke="#22120b" stroke-width="1.5"/>
+  <path d="M23 16 C28 24, 36 39, 41 48" stroke="#22120b" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M23 16 C29 24, 35 39, 41 48" stroke="#f7e1bc" stroke-width="0.9" stroke-linecap="round" opacity="0.65"/>
+</svg>

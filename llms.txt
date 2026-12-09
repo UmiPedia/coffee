@@ -1,0 +1,66 @@
+# Coffee Alchemy (coffee.umipedia.com)
+
+> Interactive 8-language coffee roastery, Maillard thermodynamics (165–235°C), 60fps fluid latte art studio, and 24-origin specialty terroir encyclopedia by UmiPedia.
+
+## Languages
+- English (Default): https://coffee.umipedia.com/
+- Simplified Chinese: https://coffee.umipedia.com/zh-cn/
+- Japanese: https://coffee.umipedia.com/ja/
+- Spanish: https://coffee.umipedia.com/es/
+- Portuguese: https://coffee.umipedia.com/pt/
+- French: https://coffee.umipedia.com/fr/
+- Turkish: https://coffee.umipedia.com/tr/
+- Arabic (RTL): https://coffee.umipedia.com/ar/
+
+## Interactive Labs & Core Hubs
+- [Roast & SCA Extraction Lab](https://coffee.umipedia.com/roast-lab/): Live 165–235°C Maillard curve, First & Second Crack Web Audio acoustics, 9-Bar espresso & V60 Gold Cup physics.
+- [60fps Fluid Latte Art Studio](https://coffee.umipedia.com/latte-art/): Real-time microfoam pouring physics with AI visual judge and historical café salon.
+- [24 World Specialty Origins Atlas](https://coffee.umipedia.com/beans/): Complete terroir, aroma chemistry, 6-axis sensory profiles, and brewing recipes.
+- [Coffee History & Craft Turning Points](https://coffee.umipedia.com/evolution/): 5 eras of coffee civilization, 1869 Ceylon Leaf Rust crisis, and 1948 9-Bar crema engineering.
+- [Coffee Science Quiz](https://coffee.umipedia.com/trivia/): 15 localized questions covering roasting chemistry, botany, and extraction science.
+- [Coffee Comparisons Hub](https://coffee.umipedia.com/compare/): 10 bilingual head-to-head brewing and origin science comparisons.
+
+## 24 Specialty Coffee Origins
+- [Torino 1895 Qualità Oro & Crema Miscela](https://coffee.umipedia.com/beans/torino-1895-oro-miscela/): Turin, Italy (Central/South American Arabica & Fine Robusta) (1,100–1,800m, Blend Washed, ideal roast 212°C).
+- [Tokyo Kissaten Nel-Drip Dark Blend](https://coffee.umipedia.com/beans/tokyo-kissaten-nel-blend/): Jinbocho & Ginza Roasteries, Tokyo, Japan (1,200–1,700m, Blend Washed, ideal roast 219°C).
+- [Ottoman Turkish Cezve Ultra-Fine Roast](https://coffee.umipedia.com/beans/ottoman-turkish-cezve/): Istanbul Coffeehouse Heritage (UNESCO Intangible Culture) (1,100–1,500m, Arabica Natural, ideal roast 209°C).
+- [Arabian Qahwa Blonde Cardamom Roast](https://coffee.umipedia.com/beans/arabic-qahwa-blonde/): Arabian Peninsula & Hijaz Heritage (UNESCO Hospitality) (1,600–2,200m, Arabica Natural, ideal roast 194°C).
+- [Ethiopia Yirgacheffe Washed G1](https://coffee.umipedia.com/beans/yirgacheffe-washed/): Gedeb & Yirgacheffe, Ethiopia (1,950–2,200m, Arabica Washed, ideal roast 198°C).
+- [Ethiopia Sidamo Guji Natural G1](https://coffee.umipedia.com/beans/guji-natural/): Guji Highlands, Oromia, Ethiopia (2,000–2,250m, Arabica Natural, ideal roast 201°C).
+- [Kenya Nyeri AA SL28/SL34](https://coffee.umipedia.com/beans/kenya-nyeri-aa/): Mount Kenya Volcanic Foothills, Nyeri, Kenya (1,750–2,000m, Arabica Washed, ideal roast 202°C).
+- [Rwanda Lake Kivu Red Bourbon](https://coffee.umipedia.com/beans/rwanda-kivu-bourbon/): Lake Kivu Western Province, Rwanda (1,700–1,950m, Arabica Washed, ideal roast 203°C).
+- [Tanzania Kilimanjaro Peaberry](https://coffee.umipedia.com/beans/kilimanjaro-peaberry/): Mount Kilimanjaro Slopes, Moshi, Tanzania (1,500–1,850m, Arabica Washed, ideal roast 205°C).
+- [Panama Boquete Esmeralda Geisha](https://coffee.umipedia.com/beans/panama-boquete-geisha/): Volcán Barú Highlands, Boquete, Panama (1,650–1,950m, Arabica Washed, ideal roast 197°C).
+- [Colombia Huila Pink Bourbon](https://coffee.umipedia.com/beans/colombia-huila-pink-bourbon/): Pitalito & San Agustín, Huila, Colombia (1,700–1,950m, Arabica Washed, ideal roast 201°C).
+- [Colombia Cauca Double-Enzyme Anaerobic](https://coffee.umipedia.com/beans/colombia-cauca-anaerobic/): El Tambo, Cauca Valley, Colombia (1,800–2,050m, Arabica Anaerobic, ideal roast 199°C).
+- [Costa Rica Tarrazú Black Honey](https://coffee.umipedia.com/beans/costa-rica-tarrazu-honey/): Tarrazú Micro-Mill Highlands, Costa Rica (1,600–1,850m, Arabica Honey, ideal roast 204°C).
+- [Guatemala Antigua Volcanic Bourbon](https://coffee.umipedia.com/beans/guatemala-antigua-bourbon/): Antigua Valley (Volcán de Fuego, Agua & Acatenango), Guatemala (1,500–1,750m, Arabica Washed, ideal roast 207°C).
+- [Brazil Cerrado Natural Yellow Bourbon](https://coffee.umipedia.com/beans/brazil-cerrado-yellow-bourbon/): Cerrado Mineiro, Minas Gerais, Brazil (1,050–1,300m, Arabica Natural, ideal roast 211°C).
+- [Jamaica Blue Mountain No. 1](https://coffee.umipedia.com/beans/jamaica-blue-mountain/): Blue Mountain Peak Misty Slopes, Jamaica (1,200–1,700m, Arabica Washed, ideal roast 204°C).
+- [China Yunnan Baoshan Gaoligong Honey](https://coffee.umipedia.com/beans/yunnan-baoshan-honey/): Gaoligong Mountains & Lujiangba, Baoshan, Yunnan, China (1,450–1,750m, Arabica Honey, ideal roast 204°C).
+- [China Yunnan Pu’er Anaerobic Natural](https://coffee.umipedia.com/beans/yunnan-puer-anaerobic/): Menglian & Pu’er Highlands, Yunnan, China (1,350–1,650m, Arabica Anaerobic, ideal roast 200°C).
+- [Yemen Mokha Bani Matar (Mattari)](https://coffee.umipedia.com/beans/yemen-mokha-mattari/): Bani Matar Terraces & Al-Makha Port, Yemen (2,000–2,400m, Arabica Natural, ideal roast 206°C).
+- [Sumatra Golden Mandheling Wet-Hulled](https://coffee.umipedia.com/beans/sumatra-golden-mandheling/): Gayo & Lintong Highlands, Sumatra, Indonesia (1,300–1,600m, Arabica Wet-Hulled, ideal roast 215°C).
+- [India Monsooned Malabar AA](https://coffee.umipedia.com/beans/india-monsooned-malabar/): Malabar Coast, Karnataka & Kerala, India (1,100–1,400m, Arabica Monsooned, ideal roast 213°C).
+- [Vietnam Da Lat Highland Fine Robusta](https://coffee.umipedia.com/beans/vietnam-dalat-fine-robusta/): Central Highlands, Lâm Đồng, Vietnam (900–1,200m, Robusta Natural, ideal roast 216°C).
+- [Kapeng Barako Giant Liberica](https://coffee.umipedia.com/beans/barako-liberica/): Batangas, Philippines & Johor, Malaysia (300–900m, Liberica Natural, ideal roast 208°C).
+- [Hawaii Kona Extra Fancy](https://coffee.umipedia.com/beans/hawaii-kona-extra-fancy/): Mauna Loa & Hualālai Volcanic Belt, Big Island, Hawaii (500–850m, Arabica Washed, ideal roast 205°C).
+
+## 10 Head-to-Head Comparisons
+- [V60 Pour-Over vs 9-Bar Espresso](https://coffee.umipedia.com/compare/v60-vs-espresso/): Gravity-driven paper percolation (1 Bar, ~1.35% TDS) delivers tea-like jasmine clarity, whereas 9-Bar espresso (~9–10% TDS) emulsifies coffee lipids into syrupy tiger-stripe Crema in 28 seconds.
+- [Coffea arabica vs Coffea canephora (Robusta)](https://coffee.umipedia.com/compare/arabica-vs-robusta/): High-altitude tetraploid Arabica packs ~60% more lipids and nearly double the sucrose for floral sweetness, while diploid Robusta carries ~2× caffeine and chlorogenic acids for dense espresso Crema.
+- [Washed Process vs Natural Process](https://coffee.umipedia.com/compare/washed-vs-natural/): Washed coffees strip the fruit pulp before fermentation to expose pure terroir acidity and tea-like clarity; Natural coffees dry intact inside whole cherries for 2–4 weeks, infusing wild strawberry jam sweetness and syrupy body.
+- [Light Roast (196–204°C) vs Dark Roast (220–230°C)](https://coffee.umipedia.com/compare/light-roast-vs-dark-roast/): Light roasts drop shortly after First Crack (~198°C) to preserve floral esters and bright fruit acids, while Dark roasts push toward Second Crack (~224°C) to trade origin nuance for smoky bittersweet cacao and oily body.
+- [Panama Boquete Geisha vs Ethiopia Yirgacheffe](https://coffee.umipedia.com/compare/geisha-vs-yirgacheffe/): Two crowns of floral specialty coffee sharing Ethiopian roots: Panama Geisha explodes with perfume-like white jasmine and honey peach, while Yirgacheffe Washed dazzles with electric bergamot Earl Grey and lemon-blossom crispness.
+- [Cold Brew Concentrate vs Japanese Iced Pour-Over](https://coffee.umipedia.com/compare/cold-brew-vs-iced-pour-over/): Cold Brew steeps coarse grounds in cold water for 12 hours, muting bitter acids for smooth chocolate velvet; Japanese Iced Pour-Over brews hot directly onto ice, locking volatile jasmine and citrus aromatics in under 3 minutes.
+- [French Press Immersion vs V60 Paper Percolation](https://coffee.umipedia.com/compare/french-press-vs-v60/): French Press steeps coarse grounds in full immersion through a metal mesh for rich, buttery body; V60 continuously flushes fresh hot water through paper for sparkling clarity and higher peak extraction.
+- [Turkish Cezve / Ibrik vs 9-Bar Italian Espresso](https://coffee.umipedia.com/compare/turkish-cezve-vs-espresso/): Turkish Cezve is the oldest unfiltered brewing art—simmering flour-fine powder (~180µm) to raise aromatic Kaimaki foam—while 9-Bar Espresso uses mechanical pressure and a metal basket to produce clean, sediment-free Crema.
+- [Honey Process vs Washed Process](https://coffee.umipedia.com/compare/honey-process-vs-washed/): Honey processing removes the cherry skin but dries the bean wrapped in its golden sticky mucilage ("miel"), bridging Washed clarity and Natural fruit sweetness with silky apricot-brown-sugar balance.
+- [Flat White vs Caffè Latte](https://coffee.umipedia.com/compare/flat-white-vs-latte/): Both marry 9-Bar espresso with silky 62°C steamed milk—yet a Flat White packs a double shot into ~160ml with razor-thin velvety microfoam for bold coffee clarity, while a Latte stretches to ~240–300ml for creamy, mellow comfort.
+
+## UmiPedia Constellation
+- [UmiPedia Hub](https://www.umipedia.com/)
+- [Worlds Directory](https://www.umipedia.com/worlds/)
+- [Dear Dino](https://dino.umipedia.com/)
+- [Tea Chronicle](https://tea.umipedia.com/)
+- [WebApp Evolution](https://webera.umipedia.com/)

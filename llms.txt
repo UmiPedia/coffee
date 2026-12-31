@@ -63,4 +63,5 @@
 - [Worlds Directory](https://www.umipedia.com/worlds/)
 - [Dear Dino](https://dino.umipedia.com/)
 - [Tea Chronicle](https://tea.umipedia.com/)
+- [PawChronicle (Dog Science & 104 Breeds)](https://dog.umipedia.com/)
 - [WebApp Evolution](https://webera.umipedia.com/)
